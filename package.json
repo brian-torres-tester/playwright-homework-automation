@@ -1,0 +1,22 @@
+{
+  "name": "playwright-homework-automation",
+  "version": "1.0.0",
+  "description": "This is the homework for febreary 2026",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brian-torres-tester/playwright-homework-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/brian-torres-tester/playwright-homework-automation/issues"
+  },
+  "homepage": "https://github.com/brian-torres-tester/playwright-homework-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.1"
+  }
+}
